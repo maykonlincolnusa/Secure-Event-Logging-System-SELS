@@ -1,0 +1,13 @@
+{
+  "source": "identity-provider",
+  "type": "access",
+  "severity": "HIGH",
+  "actor": "svc-auth",
+  "message": "Privilege escalation attempt detected",
+  "payload": {
+    "user_id": "u-1024",
+    "resource": "admin-panel",
+    "ip": "10.20.1.5"
+  }
+}
+

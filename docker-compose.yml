@@ -1,0 +1,16 @@
+services:
+  sels-api:
+    build: .
+    container_name: sels_api
+    ports:
+      - "8000:8000"
+    environment:
+      SELS_DB_PATH: /app/data/sels.db
+      SELS_HMAC_SECRET: local-dev-secret-change-me
+      SELS_HMAC_KEY_VERSION: v1
+      SELS_ALLOW_TAMPER_ENDPOINT: "true"
+    volumes:
+      - sels_data:/app/data
+
+volumes:
+  sels_data:

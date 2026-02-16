@@ -1,0 +1,2 @@
+"""SELS core application package."""
+
